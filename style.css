@@ -255,3 +255,25 @@ nav a:hover{
 }
 
 }
+.movie-title{
+    color:#fff;
+    font-size:20px;
+    text-align:center;
+    margin:20px 0;
+}
+
+.download-btn{
+    display:inline-block;
+    background:#ff2ea6;
+    color:#fff;
+    text-decoration:none;
+    padding:12px 30px;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.download-btn:hover{
+    background:#ff4db5;
+    transform:scale(1.05);
+}
